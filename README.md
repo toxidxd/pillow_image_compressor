@@ -1,0 +1,1 @@
+# pillow_image_compressor
